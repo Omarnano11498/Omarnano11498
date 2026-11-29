@@ -44,7 +44,7 @@
         font-size="54" font-weight="700" fill="#ffffff">Omar Khalid Ali</text>
   <rect x="470" y="140" width="260" height="4" rx="2" fill="url(#accent)"/>
   <text x="600" y="185" text-anchor="middle" font-family="Consolas, 'Courier New', monospace"
-        font-size="22" fill="#00C2FF">Network &amp; Automation Engineer</text>
+        font-size="22" fill="#00C2FF">IT Systems Engineer | DevOps &amp; Automation</text>
   <text x="600" y="220" text-anchor="middle" font-family="Consolas, 'Courier New', monospace"
-        font-size="15" fill="#9fb3c8">Networking · Automation · Docker · Python · C#</text>
+        font-size="15" fill="#9fb3c8">Docker · CI/CD · Linux · Python · Networking</text>
 </svg>
